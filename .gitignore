@@ -1,0 +1,15 @@
+/.github
+.DS_Store
+/.vscode
+/node_modules
+/dist
+/build
+.gemini/
+gha-creds-*.json
+*.sql
+*.psd
+.worktrees/
+
+#### Config Files
+config.php
+
